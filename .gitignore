@@ -1,0 +1,8 @@
+# vg5r-e4907a
+.DS_Store
+node_modules/
+target/
+*.class
+*.log
+dist/
+# 85ch-e410
